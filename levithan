@@ -6977,14 +6977,14 @@ end
 
         local Tbl9 = {
             content = Str13,
-            username = "Binini Hub",
+            username = "JOD-hub",
             avatar_url = "https://images-ext-1.discordapp.net/external/9LSZu__Uvs7I0N8MWag-JmwF2iT-pHCHSe2UdixGEXQ/%3Fsize%3D4096/https/cdn.discordapp.com/avatars/1262364141968949308/a_0c5fb64e2cbb35d029d73b44576c6a60.gif",
             embeds = {
                 {
                     title = "<:bananacon:1261744974534541352>  Banana Hub Notification <:bananacon:1261744974534541352>",
                     description = "**Main Status**\nUsername : ||" .. V21(LocalPlayer2.Name) .. "||",
                     color = V16(16776960),
-                    footer = { text = "Binini Hub" },
+                    footer = { text = "JOD Hub" },
                     fields = { { name = "**Frozen Dimension**", value = "```\nSpawned\n```", inline = true } },
                     thumbnail = {
                         url = "https://cdn.discordapp.com/attachments/1017024488665264218/1262729537578471504/banner_server.jpg?ex=6697a806&is=66965686&hm=e0bd7cbb8460651cc19481bf516ede631dc881b52dcebd9ab54791c37d5dc893&",
@@ -7015,14 +7015,14 @@ end
 
         local Tbl9 = {
             content = Str13,
-            username = "Binini Hub",
+            username = "jod Hub",
             avatar_url = "https://images-ext-1.discordapp.net/external/9LSZu__Uvs7I0N8MWag-JmwF2iT-pHCHSe2UdixGEXQ/%3Fsize%3D4096/https/cdn.discordapp.com/avatars/1262364141968949308/a_0c5fb64e2cbb35d029d73b44576c6a60.gif",
             embeds = {
                 {
-                    title = "<:bananacon:1261744974534541352>  Banana Hub Notification <:bananacon:1261744974534541352>",
+                    title = "<:bananacon:1261744974534541352>  JOD Hub Notification <:bananacon:1261744974534541352>",
                     description = "**Main Status**\nUsername : ||" .. V21(LocalPlayer2.Name) .. "||",
                     color = V16(16776960),
-                    footer = { text = "Binini Hub" },
+                    footer = { text = "JOD_HUB" },
                     fields = { { name = "**Status**", value = "```\nCan Find Leviathan\n```", inline = true } },
                     thumbnail = {
                         url = "https://cdn.discordapp.com/attachments/1017024488665264218/1262729537578471504/banner_server.jpg?ex=6697a806&is=66965686&hm=e0bd7cbb8460651cc19481bf516ede631dc881b52dcebd9ab54791c37d5dc893&",
@@ -7053,14 +7053,14 @@ end
 
         local Tbl9 = {
             content = Str13,
-            username = "Binini Hub",
+            username = "jod Hub",
             avatar_url = "https://images-ext-1.discordapp.net/external/9LSZu__Uvs7I0N8MWag-JmwF2iT-pHCHSe2UdixGEXQ/%3Fsize%3D4096/https/cdn.discordapp.com/avatars/1262364141968949308/a_0c5fb64e2cbb35d029d73b44576c6a60.gif",
             embeds = {
                 {
                     title = "<:bananacon:1261744974534541352>  Banana Hub Notification <:bananacon:1261744974534541352>",
                     description = "**Main Status**\nUsername : ||" .. V21(LocalPlayer2.Name) .. "||",
                     color = V16(16776960),
-                    footer = { text = "Binini Hub" },
+                    footer = { text = "JOD Hub" },
                     fields = {
                         {
                             name = "**Status**",
@@ -7104,7 +7104,7 @@ end
                     title = "<:bananacon:1261744974534541352>  Banana Hub Notification <:bananacon:1261744974534541352>",
                     description = "**Main Status**\nUsername : ||" .. V21(LocalPlayer2.Name) .. "||",
                     color = V16(16776960),
-                    footer = { text = "Binini Hub" },
+                    footer = { text = "JOD Hub" },
                     fields = { { name = "**Status**", value = "```\nStart Shoot Heart\n```", inline = true } },
                     thumbnail = {
                         url = "https://cdn.discordapp.com/attachments/1017024488665264218/1262729537578471504/banner_server.jpg?ex=6697a806&is=66965686&hm=e0bd7cbb8460651cc19481bf516ede631dc881b52dcebd9ab54791c37d5dc893&",
@@ -7135,7 +7135,7 @@ end
 
         local Tbl9 = {
             content = Str13,
-            username = "Binini Hub",
+            username = "JOD Hub",
             avatar_url = "https://images-ext-1.discordapp.net/external/9LSZu__Uvs7I0N8MWag-JmwF2iT-pHCHSe2UdixGEXQ/%3Fsize%3D4096/https/cdn.discordapp.com/avatars/1262364141968949308/a_0c5fb64e2cbb35d029d73b44576c6a60.gif",
             embeds = {
                 {
@@ -8512,7 +8512,7 @@ end
                 Old:Destroy()
             end
 
-            Overlay.Gui = Overlay.New("ScreenGui", { Name = "Cuacker_Enchanter", ResetOnSpawn = false, ZIndexBehavior = Enum.ZIndexBehavior.Sibling, Enabled = false }, PlayerGui)
+            Overlay.Gui = Overlay.New("ScreenGui", { Name = "AYUSH_Enchanter", ResetOnSpawn = false, ZIndexBehavior = Enum.ZIndexBehavior.Sibling, Enabled = false }, PlayerGui)
             Overlay.Holder = Overlay.New("Frame", {
                 AnchorPoint = Vector2.new(0.5, 0.5),
                 Position = UDim2.new(0.5, 0, 0.5, 0),
@@ -8918,7 +8918,7 @@ end
         Window:Minimize()
         HideGui = Instance.new("ScreenGui")
         HideGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
-        HideGui.Name = "Banana Cat Hub Btn"
+        HideGui.Name = "JOD_HUB Hub Btn"
         HideGui.Enabled = true
         HideGui.Parent = game:GetService("CoreGui")
         local Frame = Instance.new("Frame", HideGui)
@@ -8934,7 +8934,7 @@ end
         TextButton.Size = UDim2.new(1, 0, 1, 0)
         local ImageLabel = Instance.new("ImageLabel", Frame)
         ImageLabel.AnchorPoint = Vector2.new(0, 0)
-        ImageLabel.Image = "rbxassetid://5009915795"
+        ImageLabel.Image = "👾"
         ImageLabel.BackgroundTransparency = 1
         ImageLabel.Size = UDim2.new(0, getgenv().UIToggled and 40 or 30, 0, getgenv().UIToggled and 40 or 30)
         ImageLabel.AnchorPoint = Vector2.new(0.5, 0.5)
